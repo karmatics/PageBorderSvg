@@ -1,0 +1,36 @@
+{
+  "name": "PageBorderSvg",
+  "version": "1.0.0",
+  "description": "Procedural vintage botanical & gear SVG page border module and interactive HTML page frame studio",
+  "type": "luno-web-app",
+  "mainClass": "PageBorderSvg",
+  "entrypoint": {
+    "file": "js/PageBorderSvg.js",
+    "class": "PageBorderSvg",
+    "method": "run"
+  },
+  "main": [
+    "js/VintagePageBorder.js",
+    "js/PageBorderSvg.js"
+  ],
+  "library": [
+    "DomBasics.js",
+    "UITools.js"
+  ],
+  "styles": [
+    "css/basicsWithDialogBox.css"
+  ],
+  "processedCountSinceCheckpoint": 0,
+  "changedMethods": {
+    "PageBorderSvg/js/PageBorderSvg.js": "2026-08-24T18:34:07.900Z",
+    "PageBorderSvg/luno.json": "2026-08-24T18:24:38.420Z",
+    "PageBorderSvg/index.html": "2026-08-24T18:24:38.420Z",
+    "Library/DomBasics.js.bak": "2026-08-24T18:48:35.375Z",
+    "Library/DomBasics.js": "2026-08-24T18:48:35.375Z",
+    "Library/UITools.js.bak": "2026-08-24T18:48:35.375Z",
+    "Library/UITools.js": "2026-08-24T18:48:35.375Z",
+    "LunoPatchLog.html": "2026-08-24T18:48:35.375Z"
+  },
+  "lastCheckpointTime": "2026-12-06T05:00:29.285Z",
+  "pendingCheckpointDescription": "Clean fork initialized from BasicsWithDialogBox"
+}
